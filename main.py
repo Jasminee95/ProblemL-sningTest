@@ -1,6 +1,6 @@
 from itertools import count
 
-# ## Finn det største tallet i listen — uten å bruke max()
+# ##                    Finn det største tallet i listen — uten å bruke max()
 #
 # numbers = [4, 7, 2, 9, 1, 5]
 # biggest = numbers[0]
@@ -11,7 +11,7 @@ from itertools import count
 # print(biggest)
 #
 #
-# ## Finn det nest største tallet i listen
+# ##                        Finn det nest største tallet i listen
 #
 # numbers = [4, 7, 2, 9, 1, 5]
 # biggest = numbers[0]
@@ -26,7 +26,7 @@ from itertools import count
 # print(biggest, second)
 
 #
-# ## Mer realistisk finn topp 2 elever
+# ##                         Mer realistisk finn topp 2 elever
 #
 # students = [
 #     ["Anna", 85],
@@ -48,7 +48,7 @@ from itertools import count
 # print(f"{best[0]} har høyest poengsum med {best[1]} poeng 🥇"
 #       f"\n{secondBest[0]} er nummer 2 med {secondBest[1]} poeng 🥈")
 #
-#  ## Finn gjennomsnitt og “over snittet”
+#  ##                    Finn gjennomsnitt og “over snittet”
 #
 # students = [
 #     ["Anna", 85],
@@ -74,11 +74,11 @@ from itertools import count
 # for student in overGjennomsnitt:
 #     print(f"{student[0]} - {student[1]}")
 #
-# ## Finn duplikater
+##                      Finn duplikater
 
-# users = ["anna", "per", "anna", "jonas", "per", "maria", "anna"]
-# users = {i:users.count(i) for i in users}
-# for i in users:
-#     if users[i] > 1:
-#         print(i ,users[i])
+users = ["anna", "per", "anna", "jonas", "per", "maria", "anna"]
+users = {i:users.count(i) for i in users}
+for i in users:
+    if users[i] > 1:
+        print(i ,users[i])
 
